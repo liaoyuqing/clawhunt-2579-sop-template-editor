@@ -1,0 +1,75 @@
+{
+  "schema_version": "sop.template/0.9",
+  "meta": {
+    "key": "Member-Onboarding",
+    "name": "",
+    "category": "未知分类",
+    "owner_role": ""
+  },
+  "trigger": {
+    "kind": "scheduled",
+    "event": {},
+    "schedule": {
+      "cron": "30 10 * *"
+    },
+    "manual": {}
+  },
+  "steps": [
+    {
+      "seq": 1,
+      "step_key": "welcome_call",
+      "title": "",
+      "assignee_role": "",
+      "estimated_minutes": 0,
+      "outputs": [],
+      "description": ""
+    },
+    {
+      "seq": 1,
+      "step_key": "profile_enrich",
+      "title": "补全会员档案",
+      "assignee_role": "",
+      "estimated_minutes": 15,
+      "outputs": [
+        "profile_completeness"
+      ],
+      "description": ""
+    },
+    {
+      "seq": 3,
+      "step_key": "space_tour",
+      "title": "空间参观与工位体验",
+      "assignee_role": "",
+      "estimated_minutes": 30,
+      "outputs": [
+        "tour_feedback",
+        "tour_photo"
+      ],
+      "description": ""
+    },
+    {
+      "seq": 4,
+      "step_key": "first_match",
+      "title": "首次资源对接",
+      "assignee_role": "资源对接经理",
+      "estimated_minutes": 0,
+      "outputs": [
+        "match_candidate"
+      ],
+      "description": ""
+    },
+    {
+      "seq": 4,
+      "step_key": "first_match",
+      "title": "首次资源对接（重复键）",
+      "assignee_role": "资源对接经理",
+      "estimated_minutes": 20,
+      "outputs": [],
+      "description": ""
+    }
+  ],
+  "output_schema": {
+    "profile_completeness": "number",
+    "tour_feedback": "text"
+  }
+}

@@ -1,0 +1,19 @@
+AC编号｜状态项｜期望值｜实测值｜证据文件
+SETUP｜页面标题｜SOP 模板编辑器 · 触发与发布｜SOP 模板编辑器 · 触发与发布｜page
+AC2｜新增步骤分组文案｜包含 季度会员价值复盘｜包含｜diff-group-added
+AC2｜删除步骤分组文案｜包含 入会 30 天回访｜包含｜diff-group-removed
+AC2｜修改步骤字段级对比表格数｜>=2｜2｜diff-group-modified table.sop-diff-table
+AC2｜修改项旧值删除线元素数｜>=2｜4｜diff-group-modified del
+AC2｜修改项新值高亮元素数｜>=2｜4｜diff-group-modified ins
+AC2｜差异汇总标签｜新增 1 / 删除 1 / 修改 2｜新增 1删除 1修改 2对比基线：v1 → 待发布版本 v2｜diff-summary
+AC1｜空 release_notes 时按钮 disabled 属性｜true｜true｜publish-confirm[disabled]
+AC1｜空 release_notes 时按钮样式类｜含 t-is-disabled｜含｜publish-confirm[class]
+AC1｜空 release_notes 时提示文案｜可见｜可见｜release-notes-error
+AC1｜填写 release_notes 后按钮 disabled 属性｜null｜null｜publish-confirm[disabled]
+AC3｜错误条目渲染数量｜与 sop-lint 返回的 errors 数一致｜11｜import-errors li.sop-issue
+AC3｜警告条目渲染数量｜与 sop-lint 返回的 warnings 数一致｜8｜import-warnings li.sop-issue
+AC3｜错误码覆盖（抽查）｜含 META_NAME_EMPTY/STEP_SEQ_DUPLICATE/SCHEMA_VERSION_UNSUPPORTED｜META_NAME_EMPTY,STEP_SEQ_DUPLICATE,SCHEMA_VERSION_UNSUPPORTED｜import-errors
+AC3｜警告码覆盖（抽查）｜含 STEP_DURATION_UNSET/OUTPUT_NOT_DECLARED｜STEP_DURATION_UNSET,OUTPUT_NOT_DECLARED｜import-warnings
+AC3｜导入状态文案｜校验未通过，导入已阻止｜校验未通过，导入已阻止｜import-result
+AC3｜合计文案｜共 11 条错误、8 条警告｜共 11 条错误、8 条警告｜import-result p.sop-hint
+SCOPE｜dry-run 预览文案｜含 按当前配置将触发 N 个对象｜按当前配置将触发 31 个对象｜dry-run-result

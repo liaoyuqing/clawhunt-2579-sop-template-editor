@@ -1,0 +1,21 @@
+
+ RUN  v2.1.8 E:/AI接单/Clawhunt-4/delivery/work/2579/clawhunt-2579-sop-template-editor
+
+ ✓ tests/stable-json.test.ts (3 tests) 5ms
+ ✓ tests/cron.test.ts (11 tests) 9ms
+ ✓ tests/template-diff.test.ts (6 tests) 9ms
+ ✓ tests/sop-json.test.ts (14 tests) 16ms
+ ✓ tests/publish-dialog.test.tsx (6 tests) 540ms
+   ✓ AC1 - release_notes 为空时发布按钮不可用 > renders the confirm button disabled before any input 346ms
+ ✓ tests/import-errors.test.tsx (6 tests) 558ms
+   ✓ AC3 - 导入不合法文件时列出全部错误 > renders every error row, one DOM node per issue 378ms
+ ✓ tests/trigger-config.test.tsx (4 tests) 1116ms
+   ✓ trigger configuration > switches panels without losing the other flavours' values 420ms
+   ✓ trigger configuration > runs the dry-run preview and renders the matched object count 357ms
+
+ Test Files  7 passed (7)
+      Tests  50 passed (50)
+   Start at  20:57:13
+   Duration  31.26s (transform 9.34s, setup 3.59s, collect 69.15s, tests 2.25s, environment 13.33s, prepare 1.31s)
+
+vitest_exit=0

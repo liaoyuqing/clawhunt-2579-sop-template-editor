@@ -1,0 +1,116 @@
+/* Layout and the diff highlight colours. Plain CSS, no external UI kit. */
+
+.sop-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #1f2329;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+.sop-page-loading { display: flex; justify-content: center; padding-top: 120px; }
+.sop-page-head {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 16px; margin-bottom: 16px;
+}
+.sop-page-title { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+.sop-page-sub { margin: 0; color: #5c6675; font-size: 13px; }
+.sop-page-body { display: flex; flex-direction: column; gap: 16px; }
+
+.sop-card { box-shadow: 0 1px 2px rgba(31, 35, 41, 0.06); }
+.sop-trigger-switch { margin-bottom: 4px; }
+.sop-panel { padding: 4px 0 8px; }
+.sop-field { margin-bottom: 18px; }
+.sop-inline-field { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sop-inline-field .sop-label { margin-bottom: 0; }
+.sop-label { display: block; font-weight: 500; font-size: 13px; margin-bottom: 8px; color: #1f2329; }
+.sop-control { max-width: 460px; }
+.sop-control-narrow { width: 140px; }
+.sop-cron-input { width: 320px; }
+.sop-hint { margin: 6px 0 0; color: #7a8391; font-size: 12px; line-height: 1.6; }
+.sop-hint-inline { color: #7a8391; font-size: 12px; }
+.sop-hint-warn { color: #b06d00; }
+.sop-error { color: #d54941; font-size: 12px; margin: 6px 0 0; }
+
+.sop-conditions { margin-top: 4px; }
+.sop-conditions-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.sop-conditions-head .sop-label { margin-bottom: 0; }
+.sop-condition-row {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 10px; margin-bottom: 8px;
+  background: #fafbfc; border: 1px solid #e7e9ed; border-radius: 6px;
+}
+.sop-condition-path { width: 240px; }
+.sop-condition-op { width: 130px; }
+.sop-condition-value { width: 240px; }
+.sop-condition-raw { color: #9aa2ae; font-size: 12px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+
+.sop-summary {
+  display: flex; align-items: baseline; gap: 10px;
+  padding-top: 12px; border-top: 1px dashed #e7e9ed;
+}
+.sop-summary-label { font-size: 12px; color: #7a8391; }
+.sop-summary-code { font-size: 12px; color: #1f2329; background: #f2f3f5; padding: 2px 8px; border-radius: 4px; }
+
+.sop-cron { margin-bottom: 8px; }
+.sop-dryrun { margin-top: 8px; padding: 12px; background: #fafbfc; border: 1px solid #e7e9ed; border-radius: 6px; }
+.sop-dryrun-result { margin-top: 10px; }
+.sop-dryrun-count { margin: 0 0 8px; font-size: 14px; }
+.sop-dryrun-count strong { font-size: 18px; color: #0052d9; margin: 0 2px; }
+
+.sop-preview-head { display: flex; justify-content: space-between; align-items: flex-start; }
+.sop-preview-name { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+.sop-preview-meta { font-size: 12px; color: #7a8391; }
+.sop-step-list { list-style: none; margin: 0; padding: 0; }
+.sop-step { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid #f0f1f3; }
+.sop-step:last-child { border-bottom: none; }
+.sop-step-index {
+  flex: 0 0 28px; height: 28px; border-radius: 50%;
+  background: #0052d9; color: #fff; font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+}
+.sop-step-body { flex: 1 1 auto; }
+.sop-step-title { font-weight: 500; margin-bottom: 6px; }
+.sop-step-meta { font-size: 12px; color: #5c6675; }
+.sop-step-duration { margin-left: 8px; }
+.sop-step-outputs { margin-left: 8px; color: #7a8391; }
+.sop-step-desc { margin: 6px 0 0; font-size: 13px; color: #5c6675; line-height: 1.7; }
+
+.sop-publish { max-height: 62vh; overflow-y: auto; padding-right: 4px; }
+.sop-section-title { font-size: 14px; font-weight: 600; margin: 0 0 10px; }
+.sop-required { color: #d54941; font-size: 12px; font-weight: 400; margin-left: 4px; }
+.sop-diff-summary { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.sop-diff-groups { display: flex; flex-direction: column; gap: 12px; }
+.sop-diff-group { border: 1px solid #e7e9ed; border-radius: 6px; padding: 10px 12px; }
+.sop-diff-group-head { margin-bottom: 8px; }
+.sop-diff-step { padding: 6px 0; }
+.sop-diff-step-title { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.sop-diff-marker { font-weight: 700; width: 14px; text-align: center; }
+.sop-diff-marker-success { color: #2ba471; }
+.sop-diff-marker-danger { color: #d54941; }
+.sop-diff-seq { color: #9aa2ae; font-size: 12px; }
+.sop-diff-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 12px; }
+.sop-diff-table th { text-align: left; color: #7a8391; font-weight: 500; padding: 4px 8px; border-bottom: 1px solid #e7e9ed; }
+.sop-diff-table td { padding: 4px 8px; vertical-align: top; }
+.sop-diff-field { width: 130px; color: #5c6675; }
+.sop-diff-before { width: 42%; }
+.sop-diff-before del { color: #a8071a; background: #fff1f0; text-decoration: line-through; padding: 1px 4px; border-radius: 2px; }
+.sop-diff-after ins { color: #135200; background: #e8ffea; text-decoration: none; padding: 1px 4px; border-radius: 2px; }
+.sop-publish-notes { margin-bottom: 8px; }
+.sop-notes-input { width: 100%; }
+.sop-notes-footer { display: flex; justify-content: space-between; margin-top: 6px; }
+.sop-publish-footnote { margin: 12px 0 0; color: #7a8391; font-size: 12px; }
+.sop-publish-receipt { margin-top: 12px; }
+
+.sop-io-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sop-io-note { margin-top: 12px; }
+.sop-import-result { margin-top: 16px; padding: 12px; border: 1px solid #e7e9ed; border-radius: 6px; background: #fafbfc; }
+.sop-import-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.sop-issue-group { margin-bottom: 12px; }
+.sop-issue-title { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 13px; font-weight: 500; }
+.sop-issue-list { margin: 0; padding-left: 20px; }
+.sop-issue { display: flex; gap: 10px; flex-wrap: wrap; padding: 4px 0; font-size: 12px; line-height: 1.7; }
+.sop-issue-path { color: #0052d9; background: #f2f6ff; padding: 0 6px; border-radius: 3px; }
+.sop-issue-code { color: #a8071a; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.sop-issue-message { color: #1f2329; }

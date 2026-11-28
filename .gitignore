@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+!docs/checks/*.log
+coverage/
+.vite/
+tools/_tmp/
